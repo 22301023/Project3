@@ -59,8 +59,13 @@ public class HomeController {
 //        return "index2";
 //    }
 
+    // Model을 파라미터로 추가해야 합니다.
     @RequestMapping("/")
-    public String hello() {
+    public String hello(Model model) {
+
+        String serverTime = new java.util.Date().toString();
+        model.addAttribute("serverTime", serverTime);
+
         return "index";
     }
 }
