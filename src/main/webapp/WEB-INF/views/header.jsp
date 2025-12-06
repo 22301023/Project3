@@ -11,7 +11,7 @@
             </a>
 
             <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0 ms-4">
-                <li><a href="list.jsp" class="nav-link px-2 link-secondary">Board</a></li>
+                <li><a href="list" class="nav-link px-2 link-secondary">Board</a></li>
             </ul>
         </div>
     </div>
